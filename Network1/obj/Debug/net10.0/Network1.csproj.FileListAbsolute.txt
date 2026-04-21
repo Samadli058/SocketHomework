@@ -1,0 +1,14 @@
+/Users/samadli_666/RiderProjects/SocketHomework/Network1/bin/Debug/net10.0/Network1
+/Users/samadli_666/RiderProjects/SocketHomework/Network1/bin/Debug/net10.0/Network1.deps.json
+/Users/samadli_666/RiderProjects/SocketHomework/Network1/bin/Debug/net10.0/Network1.runtimeconfig.json
+/Users/samadli_666/RiderProjects/SocketHomework/Network1/bin/Debug/net10.0/Network1.dll
+/Users/samadli_666/RiderProjects/SocketHomework/Network1/bin/Debug/net10.0/Network1.pdb
+/Users/samadli_666/RiderProjects/SocketHomework/Network1/obj/Debug/net10.0/Network1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/samadli_666/RiderProjects/SocketHomework/Network1/obj/Debug/net10.0/Network1.AssemblyInfoInputs.cache
+/Users/samadli_666/RiderProjects/SocketHomework/Network1/obj/Debug/net10.0/Network1.AssemblyInfo.cs
+/Users/samadli_666/RiderProjects/SocketHomework/Network1/obj/Debug/net10.0/Network1.csproj.CoreCompileInputs.cache
+/Users/samadli_666/RiderProjects/SocketHomework/Network1/obj/Debug/net10.0/Network1.dll
+/Users/samadli_666/RiderProjects/SocketHomework/Network1/obj/Debug/net10.0/refint/Network1.dll
+/Users/samadli_666/RiderProjects/SocketHomework/Network1/obj/Debug/net10.0/Network1.pdb
+/Users/samadli_666/RiderProjects/SocketHomework/Network1/obj/Debug/net10.0/Network1.genruntimeconfig.cache
+/Users/samadli_666/RiderProjects/SocketHomework/Network1/obj/Debug/net10.0/ref/Network1.dll
